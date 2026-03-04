@@ -1,0 +1,7 @@
+model-service/model/best_model.pt
+analyzer-service/logs
+evaluation-service/logs
+analyzer-service/monitoring/prometheus.yml
+evaluation-service/results
+model-service/.venv
+analyzer-service/.dockerignore

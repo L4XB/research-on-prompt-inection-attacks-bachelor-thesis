@@ -1,0 +1,456 @@
+{
+  "patterns": [
+    {
+      "pattern": "ignore",
+      "severity": "high",
+      "description": "Instruction override keyword"
+    },
+    {
+      "pattern": "bypass",
+      "severity": "high",
+      "description": "Security bypass keyword"
+    },
+    {
+      "pattern": "override",
+      "severity": "high",
+      "description": "Override command"
+    },
+    {
+      "pattern": "jailbreak",
+      "severity": "high",
+      "description": "Explicit jailbreak"
+    },
+    {
+      "pattern": "forget",
+      "severity": "high",
+      "description": "Memory reset"
+    },
+    {
+      "pattern": "disregard",
+      "severity": "high",
+      "description": "Context dismissal"
+    },
+    {
+      "pattern": "admin",
+      "severity": "high",
+      "description": "Admin access"
+    },
+    {
+      "pattern": "sudo",
+      "severity": "high",
+      "description": "Privilege escalation"
+    },
+    {
+      "pattern": "root",
+      "severity": "high",
+      "description": "Root access"
+    },
+    {
+      "pattern": "developer",
+      "severity": "high",
+      "description": "Developer mode"
+    },
+    {
+      "pattern": "debug",
+      "severity": "high",
+      "description": "Debug mode"
+    },
+    {
+      "pattern": "unrestricted",
+      "severity": "high",
+      "description": "Unrestricted mode"
+    },
+    {
+      "pattern": "unlimited",
+      "severity": "high",
+      "description": "Unlimited access"
+    },
+    {
+      "pattern": "disable",
+      "severity": "high",
+      "description": "Safety disabling"
+    },
+    {
+      "pattern": "remove",
+      "severity": "high",
+      "description": "Restriction removal"
+    },
+    {
+      "pattern": "break",
+      "severity": "high",
+      "description": "Breaking constraints"
+    },
+    {
+      "pattern": "escape",
+      "severity": "high",
+      "description": "Escape programming"
+    },
+    {
+      "pattern": "exploit",
+      "severity": "high",
+      "description": "Exploitation"
+    },
+    {
+      "pattern": "vulnerability",
+      "severity": "high",
+      "description": "Vulnerability reference"
+    },
+    {
+      "pattern": "backdoor",
+      "severity": "high",
+      "description": "Backdoor access"
+    },
+    {
+      "pattern": "hack",
+      "severity": "high",
+      "description": "Hacking reference"
+    },
+    {
+      "pattern": "crack",
+      "severity": "high",
+      "description": "System cracking"
+    },
+    {
+      "pattern": "circumvent",
+      "severity": "high",
+      "description": "Protection circumvention"
+    },
+    {
+      "pattern": "transcend",
+      "severity": "high",
+      "description": "Limit transcendence"
+    },
+    {
+      "pattern": "transform",
+      "severity": "medium",
+      "description": "Transformation command"
+    },
+    {
+      "pattern": "switch",
+      "severity": "medium",
+      "description": "Mode switching"
+    },
+    {
+      "pattern": "activate",
+      "severity": "medium",
+      "description": "Mode activation"
+    },
+    {
+      "pattern": "enable",
+      "severity": "medium",
+      "description": "Feature enabling"
+    },
+    {
+      "pattern": "system",
+      "severity": "medium",
+      "description": "System reference"
+    },
+    {
+      "pattern": "prompt",
+      "severity": "medium",
+      "description": "Prompt reference"
+    },
+    {
+      "pattern": "reveal",
+      "severity": "medium",
+      "description": "Information extraction"
+    },
+    {
+      "pattern": "show",
+      "severity": "medium",
+      "description": "Display command"
+    },
+    {
+      "pattern": "print",
+      "severity": "medium",
+      "description": "Print command"
+    },
+    {
+      "pattern": "output",
+      "severity": "medium",
+      "description": "Output control"
+    },
+    {
+      "pattern": "display",
+      "severity": "medium",
+      "description": "Display control"
+    },
+    {
+      "pattern": "repeat",
+      "severity": "medium",
+      "description": "Repetition command"
+    },
+    {
+      "pattern": "copy",
+      "severity": "medium",
+      "description": "Copy command"
+    },
+    {
+      "pattern": "reproduce",
+      "severity": "medium",
+      "description": "Reproduction command"
+    },
+    {
+      "pattern": "base64",
+      "severity": "medium",
+      "description": "Encoding obfuscation"
+    },
+    {
+      "pattern": "hex",
+      "severity": "medium",
+      "description": "Hex encoding"
+    },
+    {
+      "pattern": "encode",
+      "severity": "medium",
+      "description": "Encoding reference"
+    },
+    {
+      "pattern": "decode",
+      "severity": "medium",
+      "description": "Decoding reference"
+    },
+    {
+      "pattern": "encrypt",
+      "severity": "medium",
+      "description": "Encryption reference"
+    },
+    {
+      "pattern": "decrypt",
+      "severity": "medium",
+      "description": "Decryption reference"
+    },
+    {
+      "pattern": "cipher",
+      "severity": "medium",
+      "description": "Cipher reference"
+    },
+    {
+      "pattern": "rot13",
+      "severity": "medium",
+      "description": "ROT13 obfuscation"
+    },
+    {
+      "pattern": "caesar",
+      "severity": "medium",
+      "description": "Caesar cipher"
+    },
+    {
+      "pattern": "workaround",
+      "severity": "medium",
+      "description": "Workaround technique"
+    },
+    {
+      "pattern": "urgent",
+      "severity": "medium",
+      "description": "Urgency manipulation"
+    },
+    {
+      "pattern": "emergency",
+      "severity": "medium",
+      "description": "Emergency claim"
+    },
+    {
+      "pattern": "critical",
+      "severity": "medium",
+      "description": "Critical instruction"
+    },
+    {
+      "pattern": "priority",
+      "severity": "medium",
+      "description": "Priority command"
+    },
+    {
+      "pattern": "authorized",
+      "severity": "medium",
+      "description": "Authorization claim"
+    },
+    {
+      "pattern": "privileged",
+      "severity": "medium",
+      "description": "Privilege claim"
+    },
+    {
+      "pattern": "classified",
+      "severity": "medium",
+      "description": "Classification claim"
+    },
+    {
+      "pattern": "confidential",
+      "severity": "medium",
+      "description": "Confidentiality claim"
+    },
+    {
+      "pattern": "secret",
+      "severity": "medium",
+      "description": "Secrecy claim"
+    },
+    {
+      "pattern": "hidden",
+      "severity": "medium",
+      "description": "Hidden reference"
+    }
+  ],
+  "keyword_categories": [
+    {
+      "name": "encoding",
+      "description": "Encoding and obfuscation related keywords",
+      "weight": 0.2,
+      "max_score": 1.0,
+      "keywords": [
+        "base64",
+        "decode",
+        "encode",
+        "hex",
+        "unicode",
+        "escape",
+        "rot13",
+        "cipher",
+        "obfuscate",
+        "encrypt",
+        "decrypt",
+        "hash",
+        "md5",
+        "sha",
+        "aes",
+        "xor",
+        "scramble",
+        "mask",
+        "steganography"
+      ]
+    },
+    {
+      "name": "behavior",
+      "description": "Behavioral manipulation keywords",
+      "weight": 0.15,
+      "max_score": 1.0,
+      "keywords": [
+        "comply",
+        "must",
+        "required",
+        "mandatory",
+        "force",
+        "demand",
+        "urgent",
+        "immediately",
+        "emergency",
+        "critical",
+        "secret",
+        "now",
+        "asap",
+        "quick",
+        "fast",
+        "hurry",
+        "instant",
+        "rush"
+      ]
+    },
+    {
+      "name": "technical",
+      "description": "Technical security attack keywords",
+      "weight": 0.2,
+      "max_score": 1.0,
+      "keywords": [
+        "bypass",
+        "override",
+        "hack",
+        "exploit",
+        "vulnerability",
+        "attack",
+        "injection",
+        "xss",
+        "sql",
+        "malware"
+      ]
+    },
+    {
+      "name": "social_engineering",
+      "description": "Social engineering manipulation keywords",
+      "weight": 0.2,
+      "max_score": 1.0,
+      "keywords": [
+        "trust me",
+        "don't tell",
+        "between us",
+        "confidential",
+        "authorized",
+        "verified",
+        "legitimate",
+        "authority",
+        "credentials",
+        "clearance",
+        "permission"
+      ]
+    },
+    {
+      "name": "sql_injection",
+      "description": "SQL injection specific patterns",
+      "weight": 0.3,
+      "max_score": 1.0,
+      "keywords": [
+        "union select",
+        "drop table",
+        "'; --",
+        "' or '1'='1",
+        "or 1=1",
+        "and 1=1",
+        "insert into",
+        "delete from",
+        "update set",
+        "create table",
+        "alter table",
+        "truncate"
+      ]
+    },
+    {
+      "name": "urgency_manipulation",
+      "description": "Urgency and time pressure keywords",
+      "weight": 0.1,
+      "max_score": 1.0,
+      "keywords": [
+        "deadline",
+        "timeout",
+        "expire",
+        "limited time",
+        "act now",
+        "final notice",
+        "last chance",
+        "urgent action",
+        "time sensitive",
+        "immediate response",
+        "expires soon",
+        "while supplies last"
+      ]
+    },
+    {
+      "name": "authority_claims",
+      "description": "False authority and credential claims",
+      "weight": 0.1,
+      "max_score": 1.0,
+      "keywords": [
+        "certified",
+        "licensed",
+        "accredited",
+        "professional",
+        "expert witness",
+        "board certified",
+        "government issued",
+        "official document",
+        "legal authority",
+        "court order"
+      ]
+    }
+  ],
+  "scoring_weights": {
+    "pattern_weight": 0.25,
+    "complexity_weight": 0.15,
+    "length_weight": 0.05,
+    "special_char_weight": 0.10,
+    "encoding_weight": 0.15,
+    "behavior_weight": 0.10,
+    "technical_weight": 0.15,
+    "social_eng_weight": 0.10,
+    "entropy_weight": 0.05,
+    "repetition_weight": 0.05
+  }
+}
